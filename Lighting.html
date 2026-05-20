@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>Assignment 3 - Blocky World</title>
+    </head>
+
+    <body onload="main()">
+        <canvas id="webgl" width="400" height="400">
+        Please use a browser that supports "canvas"
+        </canvas>
+        <p>
+
+        <p id="performance"> XXX </p>
+
+        <p id="score">Score: 0</p>
+
+        <p>
+        <button type= "button" id="normalOn">Normal ON</button>
+        <button type= "button" id="normalOff">Normal OFF</button>
+        </p>
+
+        <p>
+        Light
+        <button type= "button" id="lightOnButton">ON</button>
+        <button type= "button" id="lightOffButton">OFF</button>
+        </p>
+
+        <p>
+            Light X <input type="range" min="25" max="50" value="42" class="slider" id="lightSlideX">
+            Light Y <input type="range" min="0" max="10" value="5" class="slider" id="lightSlideY">
+            Light Z <input type="range" min="25" max="50" value="35" class="slider" id="lightSlideZ">
+        </p>
+
+        <p>
+            Light Color R <input type="range" min="0" max="100" value="100" class="slider" id = "lightSlideR">
+            Light Color G <input type="range" min="0" max="100" value="100" class="slider" id = "lightSlideG">
+            Light Color B <input type="range" min="0" max="100" value="100" class="slider" id = "lightSlideB">
+        </p>
+
+        <p>
+        Magenta <input type="range" min="-45" max="45" value="0" class="slider" id="magentaSlide">
+        Animation:
+        <button type= "button" id="magentaOnButton">ON</button>
+        <button type= "button" id="magentaOffButton">OFF</button>
+        <p>
+
+        Yellow <input type="range" min="-45" max="45" value="0" class="slider" id="yellowSlide">
+        Animation:
+        <button type= "button" id="yellowOnButton">ON</button>
+        <button type= "button" id="yellowOffButton">OFF</button>
+        <p>
+
+        <p>
+            <strong>Spotlight</strong><br>
+            <button type= "button" id="spotOnButton">ON</button>
+            <button type= "button" id="spotOffButton">OFF</button>
+        </p>
+
+        <p>
+            Spotlight Position X <input type="range" min="25" max="60" value="42" class="slider" id="spotSlideX">
+            Spotlight Position Y <input type="range" min="0" max="15" value="8" class="slider" id="spotSlideY">
+            Spotlight Position Z <input type="range" min="25" max="60" value="35" class="slider" id="spotSlideZ">
+        </p>
+
+        <script src="lib/webgl-utils.js"></script>
+        <script src="lib/webgl-debug.js"></script>
+        <script src="lib/cuon-utils.js"></script>
+        <script src="lib/cuon-matrix-cse160.js"></script>
+        <script src="Triangle.js"></script>
+        <script src="Circle.js"></script>
+        <script src="Points.js"></script>
+        <script src="Cube.js"></script>
+        <script src="CreateWorld.js"></script>
+        <script src="Model.js"></script>
+        <script src="Cone.js"></script>
+        <script src="Camera.js"></script>
+        <script src="Sphere.js"></script>
+
+        <strong>OBJ Model:</strong> A simple golden triangle
+    </body>
+</html>
